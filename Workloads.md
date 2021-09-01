@@ -1,4 +1,4 @@
-## <a id="applications"></a>Applications and Datasets
+# <a id="applications"></a>Applications and Datasets
 
 | Application Name      | Prefix | Sample Data              | Dataset
 |-----------------------|--------|--------------------------|--------
