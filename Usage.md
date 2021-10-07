@@ -1,3 +1,10 @@
+# Requirements
+
+* JDK >= 1.8
+* Maven (tested with 3.8.2)
+* Git
+* [statsd](https://github.com/statsd/statsd)
+
 # Installation
 
 ```bash
