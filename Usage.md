@@ -1,3 +1,5 @@
+<img alt="flow" src="https://raw.githubusercontent.com/GMAP/DSPBench/master/img/flow.png" width="300">
+
 # Requirements
 
 * JDK >= 1.8
