@@ -1,4 +1,4 @@
-<img alt="flow" src="https://raw.githubusercontent.com/GMAP/DSPBench/master/img/flow.png" width="300">
+[<img alt="flow" src="https://raw.githubusercontent.com/GMAP/DSPBench/master/img/flow.png" width="300">](https://raw.githubusercontent.com/GMAP/DSPBench/master/img/flow.png)
 
 # Requirements
 
